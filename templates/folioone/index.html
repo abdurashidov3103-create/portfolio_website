@@ -1,0 +1,108 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Home | Portfolio</title>
+
+  <!-- Favicons -->
+  <link href="{% static 'folioone/assets/img/favicon.png' %}" rel="icon">
+  <link href="{% static 'folioone/assets/img/apple-touch-icon.png' %}" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Poppins&family=Raleway&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'folioone/assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'folioone/assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static 'folioone/assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static 'folioone/assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+  <link href="{% static 'folioone/assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link href="{% static 'folioone/assets/css/main.css' %}" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+<header id="header" class="header sticky-top">
+  <div class="container d-flex align-items-center justify-content-between">
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="{% url 'folio_home' %}" class="active">Home</a></li>
+        <li><a href="{% url 'folio_about' %}">About</a></li>
+        <li><a href="{% url 'folio_resume' %}">Resume</a></li>
+        <li><a href="{% url 'folio_services' %}">Services</a></li>
+        <li><a href="{% url 'folio_portfolio' %}">Portfolio</a></li>
+        <li><a href="{% url 'folio_contact' %}">Contact</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+    <div class="header-social-links">
+      <a href="#"><i class="bi bi-twitter-x"></i></a>
+      <a href="#"><i class="bi bi-facebook"></i></a>
+      <a href="#"><i class="bi bi-instagram"></i></a>
+      <a href="#"><i class="bi bi-linkedin"></i></a>
+    </div>
+
+  </div>
+</header>
+
+<main class="main">
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero section">
+    <div class="container">
+
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1>Hello, I'm <span class="highlight">Brandon Johnson</span></h1>
+          <h2>Creative
+            <span class="typed" data-typed-items="UI/UX Designer, Web Developer"></span>
+          </h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+          <a href="{% url 'folio_portfolio' %}" class="btn btn-primary">View My Work</a>
+          <a href="{% url 'folio_contact' %}" class="btn btn-outline">Get In Touch</a>
+        </div>
+
+        <div class="col-lg-6">
+          <img src="{% static 'folioone/assets/img/profile/profile-square-11.webp' %}"
+               class="img-fluid" alt="Profile">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer" class="footer">
+  <div class="container text-center">
+    <p>© Copyright <strong>FolioOne</strong></p>
+  </div>
+</footer>
+
+<!-- Scroll Top -->
+<a href="#" id="scroll-top" class="scroll-top">
+  <i class="bi bi-arrow-up-short"></i>
+</a>
+
+<!-- Vendor JS Files -->
+<script src="{% static 'folioone/assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+<script src="{% static 'folioone/assets/vendor/aos/aos.js' %}"></script>
+<script src="{% static 'folioone/assets/vendor/typed.js/typed.umd.js' %}"></script>
+<script src="{% static 'folioone/assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+<script src="{% static 'folioone/assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+
+<!-- Main JS -->
+<script src="{% static 'folioone/assets/js/main.js' %}"></script>
+
+</body>
+</html>
